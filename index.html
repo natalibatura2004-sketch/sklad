@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Склад — Учёт рабочего времени</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="brand-icon">📦</span>
+        <div>
+          <div class="brand-title">СКЛАД</div>
+          <div class="brand-sub">Учёт рабочего времени</div>
+        </div>
+      </div>
+      <div class="header-month">
+        <button class="month-btn" id="prevMonth">&#8249;</button>
+        <span class="month-label" id="monthLabel"></span>
+        <button class="month-btn" id="nextMonth">&#8250;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TABS -->
+  <nav class="tabs">
+    <button class="tab active" data-tab="schedule">📅 График</button>
+    <button class="tab" data-tab="tabel">⏱ Табель</button>
+    <button class="tab" data-tab="salary">💰 Зарплата</button>
+    <button class="tab" data-tab="employees">👥 Сотрудники</button>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <div id="tab-schedule" class="tab-panel active"></div>
+    <div id="tab-tabel" class="tab-panel"></div>
+    <div id="tab-salary" class="tab-panel"></div>
+    <div id="tab-employees" class="tab-panel"></div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
